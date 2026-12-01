@@ -1,4 +1,4 @@
-# Radiance Company
+# Radiance Shippin Company
 
 A responsive, single-page business website for **Radiance Company**, built with HTML and CSS. The site presents the brand, showcases products, explains the company, and makes it easy for customers to place orders through WhatsApp.
 
